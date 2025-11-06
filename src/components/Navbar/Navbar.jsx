@@ -15,9 +15,10 @@ const Navbar = () => {
         <li><NavLink to="/">Home</NavLink></li>
         <li><NavLink to="/allProducts">All Products</NavLink></li>
         {
-            user && <>
-                <li><NavLink to="/myProducts">My Products</NavLink></li>
-                <li><NavLink to="/myBids">My Bids</NavLink></li>
+           <>
+    <li><NavLink to="/myProducts">My Products</NavLink></li>
+    <li><NavLink to="/myBids">My Bids</NavLink></li>
+ <li><NavLink to="/createAProduct">Create A Product</NavLink></li>
             </>
         }
 
